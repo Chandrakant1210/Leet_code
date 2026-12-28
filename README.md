@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Chandrakant1210/Leet_code/tree/master/0268-missing-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Chandrakant1210/Leet_code/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Chandrakant1210/Leet_code/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/Chandrakant1210/Leet_code/tree/master/2469-convert-the-temperature) |
 ## Recursion
 |  |
 | ------- |
