@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Chandrakant1210/Leet_code/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Chandrakant1210/Leet_code/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/Chandrakant1210/Leet_code/tree/master/2469-convert-the-temperature) |
+| [2769-find-the-maximum-achievable-number](https://github.com/Chandrakant1210/Leet_code/tree/master/2769-find-the-maximum-achievable-number) |
 ## Recursion
 |  |
 | ------- |
